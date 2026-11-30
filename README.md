@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://codeforces.com/profile/itsmeharshkumarsingh"><img src="https://img.shields.io/badge/Codeforces-Specialist%20(1436)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/itsmeharshkumarsingh/"><img src="https://img.shields.io/badge/LeetCode-Knight%20(2031)-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://codeforces.com/profile/itsmeharshkumarsingh"><img src="https://img.shields.io/badge/Codeforces-Specialist%20(1467)-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/itsmeharshkumarsingh/"><img src="https://img.shields.io/badge/LeetCode-Knight%20(2093)-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="https://www.codechef.com/users/itsmehks"><img src="https://img.shields.io/badge/CodeChef-3%20Star%20(1635)-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
   <a href="https://atcoder.jp/users/itsmehks"><img src="https://img.shields.io/badge/AtCoder-6%20Kyu%20(800)-222222?style=for-the-badge" /></a>
 </p>
