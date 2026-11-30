@@ -39,7 +39,7 @@
 | :--- | :--- |
 | **Target Roles** | **Software Development Engineer (SDE)** · **Backend & Distributed Systems** · **Applied AI / ML Infrastructure** |
 | **Core Architecture** | Sub-millisecond Go (Gin) proxies ($82\mu s$ overhead) · MySQL `START TRANSACTION` & row-level locking · FAISS vector search ($L_2 \le 0.05$) · NLP/MCDM pipelines (TextRank, SBERT, TOPSIS) · FastAPI & Docker |
-| **Algorithmic Pedigree** | [**Codeforces Specialist (1436)**](https://codeforces.com/profile/itsmeharshkumarsingh) · [**LeetCode Knight (2031)**](https://leetcode.com/u/itsmeharshkumarsingh/) · [**CodeChef 3-Star (1635)**](https://www.codechef.com/users/itsmehks) · **ICPC Prelims Global Rank 955** |
+| **Algorithmic Pedigree** | [**Codeforces Specialist (1467)**](https://codeforces.com/profile/itsmeharshkumarsingh) · [**LeetCode Knight (2093)**](https://leetcode.com/u/itsmeharshkumarsingh/) · [**CodeChef 3-Star (1635)**](https://www.codechef.com/users/itsmehks) · **ICPC Prelims Global Rank 955** |
 | **Global Recognition** | **ThAT Fellow '26 (Top 100 Globally)** — AE Global Summit 2026 (London), collaborating with researchers from Google DeepMind, Microsoft, NVIDIA & Oxford |
 | **Experience** | **Problem Setter Intern @ AskSenior** (Authoring CP problems, test cases & editorials) · [**Technical Creator**](https://www.youtube.com/@itsmeharshkumarsingh) (25+ C++ & OA optimization breakdowns) |
 | **Education** | **B.Tech in Information Technology**, National Institute of Technology (NIT) Raipur (2024–2028 · **CGPA: 8.38/10.0**) |
